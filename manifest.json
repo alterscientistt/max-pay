@@ -1,0 +1,22 @@
+{
+  "name": "MAX PAY - Smart Investment App",
+  "short_name": "MAX PAY",
+  "description": "Smart Investment, Daily Earnings, Passive Income. Download MAX PAY APK and start earning.",
+  "start_url": "/max%20pay%20download/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a73e8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='32' fill='%231a73e8'/%3E%3Ctext x='96' y='128' font-size='96' font-weight='900' fill='white' text-anchor='middle' font-family='sans-serif'%3EM%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='64' fill='%231a73e8'/%3E%3Ctext x='256' y='340' font-size='240' font-weight='900' fill='white' text-anchor='middle' font-family='sans-serif'%3EM%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
